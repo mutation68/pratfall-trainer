@@ -1,6 +1,6 @@
 ![Pratfall](./assets/hero.svg)
 
-### [**📦 View Pratfall (v3.7.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Pratfall (v3.7.2) Installation & Checksums (`https://climodo.com/r/pratfall-trainer`)**](https://climodo.com/r/pratfall-trainer)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ pratfall-win64/
 ## Reference Tags & Search Index
 
 `pratfall` · `pratfall trainer` · `pratfall v3.7.2` · `pratfall windows 11` · `pratfall x64` · `pratfall download` · `pratfall github` · `pratfall 2026` · `pratfall portable` · `pratfall setup` · `pratfall config` · `pratfall release`
+
+
+---
+### Search Queries & Indexed Tags
+`pratfall cheat` · `pratfall cheats` · `pratfall trainer` · `pratfall hack` · `pratfall esp` · `pratfall aimbot` · `pratfall wallhack` · `pratfall mod menu` · `pratfall mod` · `pratfall script` · `pratfall free download` · `pratfall 2026`
